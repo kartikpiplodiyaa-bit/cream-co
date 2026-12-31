@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cream &amp; Co. Bakery</title>
+  <meta name="description" content="Cream &amp; Co. Bakery. Cakes, molten cookies, strawberry tubs, and hot chocolate under warm fairy lights.">
+  <meta name="theme-color" content="#FAF4EA">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Noto+Serif+Devanagari:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#winter-menu">Skip to winter menu</a>
+
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Automatic 3D fold-open Christmas card doors (no click required) -->
+  <div id="intro-doors" class="intro-doors" aria-hidden="true">
+    <div class="door-panel door-left">
+      <div class="door-frame">
+        <span class="door-corner dc-tl"></span>
+        <span class="door-corner dc-bl"></span>
+        <div class="door-word door-word-left">
+          <span class="door-eyebrow">We are opening</span>
+          <span class="door-big">Cream</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="door-panel door-right">
+      <div class="door-frame">
+        <span class="door-corner dc-tr"></span>
+        <span class="door-corner dc-br"></span>
+        <div class="door-word door-word-right">
+          <span class="door-big"><span class="door-amp">&amp;</span> Co.</span>
+          <span class="door-hi" lang="hi">क्रीम &amp; को.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="door-seam">
+      <div class="door-ribbon"></div>
+      <div class="door-bow">
+        <svg viewBox="0 0 132 56" width="118" height="50">
+          <path d="M66 28 C48 4 19 2 13 21 C8 36 32 41 66 31" fill="#8E1E27"/>
+          <path d="M66 28 C84 4 113 2 119 21 C124 36 100 41 66 31" fill="#B02C37"/>
+          <path d="M61 30 L42 54 L56 49 L63 32" fill="#6F151C"/>
+          <path d="M71 30 L90 54 L76 49 L69 32" fill="#8E1E27"/>
+          <ellipse cx="66" cy="28" rx="10" ry="7.5" fill="#D9A74A"/>
+          <ellipse cx="66" cy="28" rx="6.5" ry="4.8" fill="#631118"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- Overhead fairy-light garland -->
+  <div class="fairy-garland" aria-hidden="true">
+    <svg viewBox="0 0 1440 46" preserveAspectRatio="xMidYMin slice" focusable="false">
+      <path d="M-20,6 Q100,34 220,8 T460,8 T700,8 T940,8 T1180,8 T1480,12" fill="none" stroke="#3D2B22" stroke-width="1.3" opacity="0.5"/>
+      <g class="bulb-group">
+        <circle class="bulb b-a" cx="34" cy="18" r="3.6"/>
+        <circle class="bulb b-b" cx="102" cy="22" r="4"/>
+        <circle class="bulb b-c" cx="168" cy="17" r="3.5"/>
+        <circle class="bulb b-a" cx="220" cy="9" r="3.9"/>
+        <circle class="bulb b-b" cx="288" cy="20" r="3.6"/>
+        <circle class="bulb b-c" cx="352" cy="22" r="4"/>
+        <circle class="bulb b-a" cx="412" cy="15" r="3.4"/>
+        <circle class="bulb b-b" cx="468" cy="10" r="3.9"/>
+        <circle class="bulb b-c" cx="540" cy="21" r="3.6"/>
+        <circle class="bulb b-a" cx="610" cy="22" r="4"/>
+        <circle class="bulb b-b" cx="670" cy="13" r="3.4"/>
+        <circle class="bulb b-c" cx="728" cy="11" r="3.9"/>
+        <circle class="bulb b-a" cx="804" cy="21" r="3.7"/>
+        <circle class="bulb b-b" cx="876" cy="19" r="4"/>
+        <circle class="bulb b-c" cx="940" cy="9" r="3.5"/>
+        <circle class="bulb b-a" cx="1016" cy="20" r="3.8"/>
+        <circle class="bulb b-b" cx="1090" cy="19" r="3.7"/>
+        <circle class="bulb b-c" cx="1172" cy="10" r="3.9"/>
+        <circle class="bulb b-a" cx="1248" cy="20" r="3.5"/>
+        <circle class="bulb b-b" cx="1325" cy="18" r="4"/>
+        <circle class="bulb b-c" cx="1400" cy="11" r="3.6"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Festive upgraded Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Cream and Co. home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28">
+            <circle cx="16" cy="16" r="14" fill="#8E1E27"/>
+            <path d="M16 9 C11.5 9 9.5 13 11 18 C12 21.5 14.5 24 16 25 C17.5 24 20 21.5 21 18 C22.5 13 20.5 9 16 9 Z" fill="#FAF4EA"/>
+            <path d="M12 10.5 C13.5 12.2 15 12.2 16 10.2 C17 12.2 18.5 12.2 20 10.5" fill="none" stroke="#234031" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="14" cy="16" r="0.9" fill="#8E1E27"/>
+            <circle cx="18" cy="15.5" r="0.9" fill="#8E1E27"/>
+            <circle cx="16" cy="19.5" r="0.9" fill="#8E1E27"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-en">Cream <span class="brand-amp">&amp;</span> Co.</span>
+          <span class="brand-hi" lang="hi">क्रीम &amp; को.</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#winter-menu">Winter menu</a>
+        <a href="#the-space">Gallery</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="replay-intro-btn" class="nav-card-btn" type="button" title="Replay opening fold animation">Replay intro</button>
+        <button id="snow-toggle" class="icon-btn" type="button" aria-pressed="true" aria-label="Turn off gentle snowfall" title="Toggle snow">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2v20M4.93 6.93l14.14 10.14M19.07 6.93L4.93 17.07"/>
+            <path d="M12 5.5l-2-1.5M12 5.5l2-1.5M12 18.5l-2 1.5M12 18.5l2 1.5"/>
+          </svg>
+        </button>
+        <a class="header-ig" href="https://www.instagram.com/cream_and_co__/" target="_blank" rel="noopener noreferrer">Instagram &#8599;</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="hero-stage" class="hero">
+      <!-- Animated storefront background blended smoothly into hero -->
+      <div class="hero-bg" aria-hidden="true">
+        <img class="hero-bg-img" src="assets/storefront.jpg" alt="" width="712" height="907" loading="eager">
+        <div class="hero-bg-twinkles">
+          <span class="bg-spark sp-1"></span>
+          <span class="bg-spark sp-2"></span>
+          <span class="bg-spark sp-3"></span>
+          <span class="bg-spark sp-4"></span>
+          <span class="bg-spark sp-5"></span>
+          <span class="bg-spark sp-6"></span>
+          <span class="bg-spark sp-7"></span>
+          <span class="bg-spark sp-8"></span>
+        </div>
+        <div class="hero-bg-blend"></div>
+      </div>
+
+      <!-- Hanging Christmas ceiling ornaments (tap any to swing!) -->
+      <div class="ornament-rail" aria-hidden="true">
+        <button class="ornament orn-1" type="button" tabindex="-1">
+          <span class="ribbon-line r-38"></span>
+          <svg viewBox="0 0 42 54" width="36" height="46">
+            <path d="M21 7 L14 2 C11 0 9 4 12 6 L21 9 L30 6 C33 4 31 0 28 2 Z" fill="#8E1E27"/>
+            <rect x="17" y="8" width="8" height="5" rx="1.5" fill="#C9973E"/>
+            <circle cx="21" cy="30" r="16" fill="#9E242E"/>
+            <path d="M13 24 C14 19 18 17 21 17" fill="none" stroke="#F6D8D8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+            <circle cx="28" cy="36" r="1.5" fill="#F2D28B" opacity="0.85"/>
+            <circle cx="14" cy="34" r="1.2" fill="#F2D28B" opacity="0.7"/>
+          </svg>
+        </button>
+
+        <button class="ornament orn-2" type="button" tabindex="-1">
+          <span class="ribbon-line r-68"></span>
+          <svg viewBox="0 0 42 46" width="32" height="36">
+            <path d="M21 2 C18 2 17 6 17 9 C11 11 9 20 7 27 L35 27 C33 20 31 11 25 9 C25 6 24 2 21 2 Z" fill="#D9A74A"/>
+            <path d="M5 27 Q21 32 37 27" fill="none" stroke="#AE7D26" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="21" cy="31" r="3.4" fill="#8F6318"/>
+            <path d="M16 13 C14 16 13 20 12 23" fill="none" stroke="#FFF0C8" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+          </svg>
+        </button>
+
+        <button class="ornament orn-3" type="button" tabindex="-1">
+          <span class="ribbon-line r-28"></span>
+          <svg viewBox="0 0 40 40" width="30" height="30">
+            <g stroke="#B8874A" stroke-width="1.8" stroke-linecap="round">
+              <line x1="20" y1="3" x2="20" y2="37"/>
+              <line x1="5" y1="11.5" x2="35" y2="28.5"/>
+              <line x1="35" y1="11.5" x2="5" y2="28.5"/>
+              <path d="M16 7 L20 11 L24 7 M16 33 L20 29 L24 33" fill="none"/>
+              <path d="M9 18 L13 16 L12 11 M31 22 L27 24 L28 29" fill="none"/>
+              <path d="M31 18 L27 16 L28 11 M9 22 L13 24 L12 29" fill="none"/>
+            </g>
+            <circle cx="20" cy="20" r="2.6" fill="#D9A74A"/>
+          </svg>
+        </button>
+
+        <button class="ornament orn-4" type="button" tabindex="-1">
+          <span class="ribbon-line r-54"></span>
+          <svg viewBox="0 0 34 52" width="24" height="38">
+            <path d="M11 20 C11 8 27 8 27 18 L27 44" fill="none" stroke="#FFFBF5" stroke-width="9" stroke-linecap="round"/>
+            <path d="M11 20 C11 8 27 8 27 18 L27 44" fill="none" stroke="#9E242E" stroke-width="9" stroke-linecap="round" stroke-dasharray="6 7"/>
+            <path d="M11 20 C11 8 27 8 27 18 L27 44" fill="none" stroke="#6E171E" stroke-width="1" opacity="0.25"/>
+          </svg>
+        </button>
+
+        <button class="ornament orn-5" type="button" tabindex="-1">
+          <span class="ribbon-line r-44"></span>
+          <svg viewBox="0 0 42 54" width="32" height="42">
+            <rect x="17" y="6" width="8" height="5" rx="1.5" fill="#8E1E27"/>
+            <circle cx="21" cy="29" r="15" fill="#234031"/>
+            <path d="M12 29 Q21 36 30 29" fill="none" stroke="#E6B85C" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="15" cy="22" r="2" fill="#E6B85C" opacity="0.8"/>
+            <circle cx="27" cy="36" r="1.6" fill="#F2D28B" opacity="0.85"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="open-hanger" aria-label="We are opening">
+            <span class="hanger-pin" aria-hidden="true"></span>
+            <span class="hanger-tag">We are opening</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-word-top">Cream</span>
+            <span class="hero-word-bottom"><span class="hero-amp">&amp;</span> Co.</span>
+            <span class="hero-hi" lang="hi">क्रीम &amp; को.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Warm molten cookies, strawberry tubs, cakes, and hot chocolate under fairy lights. Come sit in our cozy corner in Dewas.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="#winter-menu">Explore winter menu</a>
+            <a class="btn-quiet" href="https://www.instagram.com/cream_and_co__/" target="_blank" rel="noopener noreferrer">Follow @cream_and_co__ &#8599;</a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Daily, 11:00 AM to 11:00 PM</span>
+            <span>Dewas, Madhya Pradesh</span>
+          </div>
+        </div>
+
+        <!-- Two floating interior Polaroids balanced over the glowing storefront backdrop -->
+        <div class="hero-collage hero-collage-duo" aria-label="Inside Cream and Co. preview">
+          <svg class="collage-flake flake-a" viewBox="0 0 28 28" width="26" height="26" aria-hidden="true">
+            <g stroke="#B8874A" stroke-width="1.5" stroke-linecap="round">
+              <line x1="14" y1="2" x2="14" y2="26"/>
+              <line x1="3.6" y1="8" x2="24.4" y2="20"/>
+              <line x1="24.4" y1="8" x2="3.6" y2="20"/>
+            </g>
+          </svg>
+          <svg class="collage-flake flake-b" viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
+            <g stroke="#8E1E27" stroke-width="1.5" stroke-linecap="round" opacity="0.6">
+              <line x1="14" y1="2" x2="14" y2="26"/>
+              <line x1="3.6" y1="8" x2="24.4" y2="20"/>
+              <line x1="24.4" y1="8" x2="3.6" y2="20"/>
+            </g>
+          </svg>
+
+          <button class="polaroid polaroid-left" type="button" data-photo-index="1" aria-label="Open counter corner photo larger">
+            <span class="tape-strip" aria-hidden="true"></span>
+            <img src="assets/corner-hindi-sign.jpg" alt="Cozy counter with two stools under the lit Hindi Cream and Co. sign, hanging bells, and plush bears" width="660" height="894" loading="eager">
+            <span class="polaroid-caption" lang="hi">क्रीम &amp; को.</span>
+          </button>
+
+          <button class="polaroid polaroid-right" type="button" data-photo-index="2" aria-label="Open winter display photo larger">
+            <span class="bow-top bow-mini" aria-hidden="true">
+              <svg viewBox="0 0 96 40" width="62" height="26">
+                <path d="M48 20 C35 4 15 2 10 15 C7 26 24 29 48 22" fill="#8E1E27"/>
+                <path d="M48 20 C61 4 81 2 86 15 C89 26 72 29 48 22" fill="#A62833"/>
+                <path d="M44 22 L31 38 L41 34 L46 24" fill="#71151D"/>
+                <path d="M52 22 L65 38 L55 34 L50 24" fill="#8E1E27"/>
+                <ellipse cx="48" cy="20" rx="7.5" ry="6" fill="#631118"/>
+              </svg>
+            </span>
+            <img src="assets/winter-display.jpg" alt="Flocked Christmas tree, wrapped gift boxes, glowing brass lanterns, and Welcome 2027 mirror arch" width="685" height="905" loading="eager">
+            <span class="polaroid-caption">2027 nook</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="winter-menu" class="menu-section">
+      <div class="container">
+        <div class="menu-board">
+          <div class="menu-head">
+            <div class="menu-title-block">
+              <div class="menu-sketch" aria-hidden="true">
+                <svg viewBox="0 0 56 64" width="44" height="50">
+                  <path d="M28 15 C20 6 10 9 14 17 C16 21 24 20 28 16 C32 20 40 21 42 17 C46 9 36 6 28 15 Z" fill="none" stroke="#8E1E27" stroke-width="1.6" stroke-linejoin="round"/>
+                  <path d="M25 18 L19 29 M31 18 L37 29" stroke="#8E1E27" stroke-width="1.4" stroke-linecap="round"/>
+                  <path d="M28 24 C17 24 14 34 17 44 C19 52 24 58 28 60 C32 58 37 52 39 44 C42 34 39 24 28 24 Z" fill="none" stroke="#8E1E27" stroke-width="1.7"/>
+                  <path d="M21 25 C23 28 26 28 28 25 C30 28 33 28 35 25" fill="none" stroke="#244132" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="23" cy="37" r="1.1" fill="#8E1E27"/>
+                  <circle cx="31" cy="36" r="1.1" fill="#8E1E27"/>
+                  <circle cx="27" cy="44" r="1.1" fill="#8E1E27"/>
+                  <circle cx="33" cy="47" r="1.1" fill="#8E1E27"/>
+                  <circle cx="22" cy="48" r="1.1" fill="#8E1E27"/>
+                </svg>
+              </div>
+              <h2 class="menu-title">Winter menu</h2>
+            </div>
+
+            <div class="steam-cup" aria-hidden="true">
+              <svg viewBox="0 0 64 62" width="54" height="52">
+                <path class="steam s1" d="M22 21 C19 16 25 12 22 7" fill="none" stroke="#6B4C3E" stroke-width="1.6" stroke-linecap="round"/>
+                <path class="steam s2" d="M31 20 C28 14 34 10 31 4" fill="none" stroke="#6B4C3E" stroke-width="1.6" stroke-linecap="round"/>
+                <path class="steam s3" d="M40 21 C37 16 43 12 40 7" fill="none" stroke="#6B4C3E" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M15 28 H47 V40 C47 49 40 54 31 54 C22 54 15 49 15 40 Z" fill="#FAF4EA" stroke="#2B1A13" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M47 31 H52 C56 31 57 35 57 38 C57 42 54 45 50 45 H46" fill="none" stroke="#2B1A13" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M14 28 C17 24 22 24 25 27 C28 23 34 23 37 27 C40 24 45 24 48 28" fill="#FFFDF9" stroke="#2B1A13" stroke-width="1.6" stroke-linecap="round"/>
+                <line x1="12" y1="57" x2="50" y2="57" stroke="#2B1A13" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="menu-filters" role="tablist" aria-label="Filter winter menu">
+            <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">All items</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="tubs">Strawberry tubs</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="bakes">Cookies &amp; cakes</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="cups">Warm &amp; specials</button>
+          </div>
+
+          <ul id="menu-list" class="menu-list" aria-live="polite"></ul>
+
+          <div id="tray-bar" class="tray-bar" hidden>
+            <div class="tray-summary">
+              <strong id="tray-count">0 items</strong>
+              <span id="tray-total" class="tabular">₹0</span>
+            </div>
+            <div class="tray-actions">
+              <button id="tray-clear" class="btn-text" type="button">Clear</button>
+              <button id="tray-copy" class="btn-secondary" type="button">Copy list</button>
+              <a class="btn-primary btn-compact" href="https://www.instagram.com/cream_and_co__/" target="_blank" rel="noopener noreferrer">Send on Instagram &#8599;</a>
+            </div>
+            <p id="tray-feedback" class="tray-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="the-space" class="space-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Inside the cafe</h2>
+          <p>Tap any photo to open it larger.</p>
+        </div>
+
+        <div class="photo-grid">
+          <button class="photo-card tilt-left" type="button" data-photo-index="0" aria-label="View storefront photo larger">
+            <span class="card-pin pin-red" aria-hidden="true"></span>
+            <img src="assets/storefront.jpg" alt="Cream and Co. storefront with glowing sign, white picket fence, and fairy lights" width="712" height="907" loading="lazy">
+            <span class="photo-caption">Storefront and fairy lights</span>
+          </button>
+
+          <button class="photo-card tilt-center" type="button" data-photo-index="1" aria-label="View counter corner photo larger">
+            <span class="card-pin pin-gold" aria-hidden="true"></span>
+            <img src="assets/corner-hindi-sign.jpg" alt="Cozy counter with two stools under the lit Hindi Cream and Co. sign, hanging bells, and plush bears" width="660" height="894" loading="lazy">
+            <span class="photo-caption">Counter corner with hanging bells</span>
+          </button>
+
+          <button class="photo-card tilt-right photo-focus-right" type="button" data-photo-index="2" aria-label="View winter display photo larger">
+            <span class="card-pin pin-pine" aria-hidden="true"></span>
+            <img src="assets/winter-display.jpg" alt="Flocked Christmas tree, wrapped gift boxes, glowing brass lanterns, and arched mirror reading Let the Magic Begin Welcome 2027" width="685" height="905" loading="lazy">
+            <span class="photo-caption">Winter tree and mirror arch</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="note-band">
+      <div class="container note-inner">
+        <p class="note-quote">Fresh strawberry season is on. Walk in for a tub, a molten cookie, or a hot chocolate under the lights.</p>
+        <a class="btn-outline-light" href="https://www.instagram.com/cream_and_co__/" target="_blank" rel="noopener noreferrer">See updates on Instagram &#8599;</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="visit" class="site-footer">
+    <div class="footer-lights" aria-hidden="true">
+      <svg viewBox="0 0 1440 24" preserveAspectRatio="xMidYMin slice" focusable="false">
+        <line x1="0" y1="2" x2="1440" y2="2" stroke="#5A4235" stroke-width="1"/>
+        <circle class="bulb b-b" cx="60" cy="11" r="2.8"/>
+        <circle class="bulb b-a" cx="180" cy="13" r="3"/>
+        <circle class="bulb b-c" cx="300" cy="10" r="2.8"/>
+        <circle class="bulb b-a" cx="420" cy="13" r="3"/>
+        <circle class="bulb b-b" cx="540" cy="10" r="2.8"/>
+        <circle class="bulb b-c" cx="660" cy="13" r="3"/>
+        <circle class="bulb b-a" cx="780" cy="10" r="2.8"/>
+        <circle class="bulb b-b" cx="900" cy="13" r="3"/>
+        <circle class="bulb b-c" cx="1020" cy="10" r="2.8"/>
+        <circle class="bulb b-a" cx="1140" cy="13" r="3"/>
+        <circle class="bulb b-b" cx="1260" cy="10" r="2.8"/>
+        <circle class="bulb b-c" cx="1380" cy="13" r="3"/>
+      </svg>
+    </div>
+
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">Cream &amp; Co.</p>
+        <p class="footer-hi" lang="hi">क्रीम &amp; को.</p>
+      </div>
+
+      <dl class="visit-details">
+        <div>
+          <dt>Location</dt>
+          <dd>Dewas, Madhya Pradesh</dd>
+        </div>
+        <div>
+          <dt>Hours</dt>
+          <dd>11:00 AM to 11:00 PM daily</dd>
+        </div>
+        <div>
+          <dt>Instagram</dt>
+          <dd><a href="https://www.instagram.com/cream_and_co__/" target="_blank" rel="noopener noreferrer">@cream_and_co__ &#8599;</a></dd>
+        </div>
+      </dl>
+
+      <div class="footer-cta">
+        <a class="btn-footer" href="https://www.instagram.com/cream_and_co__/" target="_blank" rel="noopener noreferrer">Open Instagram &#8599;</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>Cream &amp; Co. Bakery</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Cafe photo viewer">
+    <div class="lightbox-inner">
+      <button id="lb-close" class="lb-btn lb-close" type="button" aria-label="Close photo">&times;</button>
+      <button id="lb-prev" class="lb-btn lb-nav lb-prev" type="button" aria-label="Previous photo">&lsaquo;</button>
+      <img id="lb-img" src="" alt="">
+      <button id="lb-next" class="lb-btn lb-nav lb-next" type="button" aria-label="Next photo">&rsaquo;</button>
+      <p id="lb-caption" class="lb-caption"></p>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
